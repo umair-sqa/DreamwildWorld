@@ -47,4 +47,7 @@ Use `on-hold` or `cancelled` where appropriate. A written plan is not proof that
 - [All stories and creation rules](stories/README.md)
 - [New story template](stories/_template/README.md)
 - [Production workflow](production/WORKFLOW.md)
+- [Prompt guide and templates](prompts/PROMPT-GUIDE.md)
+- [Video tool limits](production/TOOLS.md)
+- [Lessons learned](lessons.md)
 - [Production status board](production/STATUS-BOARD.md)

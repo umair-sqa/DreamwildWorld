@@ -2,6 +2,18 @@
 
 Use each prompt as a separate generation. Set the project to 9:16 vertical, 1080 × 1920 target. The source boards specify approximately 2.5s, 2.5s, and 3.0s. Use image references for the start/end frames wherever possible.
 
+## Length settings
+
+Kling 4.5 generates whole seconds with a 3-second minimum ([tool limits](../../../../production/TOOLS.md)), so 2.5 s cannot be selected.
+
+| Clip | Generate | Use in edit | Trim |
+|---|---:|---:|---|
+| 1A | 3 s | 2.5 s | From the start, to keep the explosion |
+| 1B | 3 s | 2.5 s | From the start, to keep the last frame that joins 1C |
+| 1C | 3 s | 3.0 s | None |
+
+If the wolf reveal feels rushed, generate 1C at 4–5 s and extend the edit.
+
 ## Global negative / consistency direction
 
 No text, no captions, no logos, no watermark, no border, no letterboxing. No extra planets, moons, rings, spacecraft, buildings, characters, or UI. Avoid flicker, morphing, melting geometry, unstable planet positions, inconsistent star design, or wolf anatomy changes. Keep camera motion smooth and deliberate. Preserve the input composition and character identity.

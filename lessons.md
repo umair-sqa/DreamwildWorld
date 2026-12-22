@@ -155,6 +155,35 @@ A visually attractive frame can still come from a clip with flicker, distorted a
 
 Review the full rendered clip in motion. Check the opening, middle, ending, subject consistency, camera movement, artifacts, and whether the intended action actually happens. Approve the video asset, not just its thumbnail.
 
+### LSN-007 — Check the model's minimum clip length before locking the shot list
+
+**Date:** 2026-12-22  
+**Story / episode:** New Wolf World — Episode 01  
+**Category:** Tool compatibility / pre-production  
+**Status:** Process rule established
+
+**What happened**
+
+Clips 1A and 1B were planned at 2.5 seconds each for Kling 4.5. Published guides list its range as 3 to 45 seconds, in whole seconds. This was found in a documentation check, before any recorded generation.
+
+**Impact**
+
+The two clips cannot be generated at their planned length. No recorded credits were lost.
+
+**Lesson**
+
+Edit length and generated length are different numbers. A 2.5-second beat is fine in the edit, but the tool may not produce it.
+
+**Prevention rule**
+
+Record both lengths in the shot list. Generate at a supported length, then trim. Check [production/TOOLS.md](production/TOOLS.md), then the tool itself.
+
+**Related files / links**
+
+[Episode 01 prompts](stories/new-wolf-world/episode-01/prompts/kling-4.5-prompts.md)
+
+---
+
 ## Reusable mistake / lesson template
 
 Copy this section for every new lesson.

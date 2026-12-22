@@ -8,6 +8,8 @@
 
 Target assembled runtime: approximately 8 seconds.
 
+Clips 1A and 1B are generated at 3 s (Kling 4.5 minimum). Trim 0.5 s from the **start** of each, so the explosion and the 1B → 1C join are kept.
+
 ## Audio layers
 
 - Music: restrained epic cosmic score, orchestral/choir texture, gradual lift from mystery to wonder.

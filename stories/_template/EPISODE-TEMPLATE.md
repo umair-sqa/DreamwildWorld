@@ -22,9 +22,11 @@
 
 ## Clip / shot breakdown
 
-| Clip ID | Time | Duration | Story beat | Asset inputs | Status |
-|---|---:|---:|---|---|---|
-| ABC-EP###-C01 | 00:00 | TBD | TBD | TBD | planned |
+Generated length must be one the tool supports ([limits](../../production/TOOLS.md)). Trim to the edit length afterwards.
+
+| Clip ID | Time | Edit length | Generated length | Story beat | Asset inputs | Status |
+|---|---:|---:|---:|---|---|---|
+| ABC-EP###-C01 | 00:00 | TBD | TBD | TBD | TBD | planned |
 
 ## Narration / dialogue
 
@@ -32,7 +34,7 @@
 
 ## Prompts
 
-Link to each exact generation prompt under this episode's prompts/ folder. Record model, mode, duration, aspect ratio, reference images, and generation settings.
+Link to each exact generation prompt under this episode's prompts/ folder. Write them with the [prompt guide](../../prompts/PROMPT-GUIDE.md). Record model, mode, duration, aspect ratio, reference images, and generation settings.
 
 ## Asset checklist
 
