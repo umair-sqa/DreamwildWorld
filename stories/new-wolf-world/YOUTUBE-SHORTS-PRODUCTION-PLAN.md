@@ -14,7 +14,7 @@ Adapt the canonical origin story into a connected sequence of vertical cinematic
 - Hard runtime limit: under 3:00, including title cards and end cards.
 - Primary format: 9:16 vertical.
 - Visual approach: AI-generated animated clips assembled in an editor.
-- Story delivery: third-person narration, restrained dialogue, cinematic music, and sound design.
+- Story delivery: third-person narration, restrained dialogue, battle sound effects, environmental ambience, and deliberate silence; no music.
 - Audience: viewers encountering the world for the first time. The story must be understandable without reading the repository's lore files.
 
 The four-part structure below is a proposed production breakdown, not a claim that the videos have already been scripted, generated, or released.
@@ -49,7 +49,7 @@ The four-part structure below is a proposed production breakdown, not a claim th
 | Beat | Approx. time | Visual / story purpose |
 |---|---:|---|
 | Opening hook | 0:00–0:08 | Two great Cosmic Wolves appear in a vast cosmic battlefield. |
-| Collision | 0:08–0:25 | A brief, visually legible confrontation. Avoid an overlong fight. |
+| Collision | 0:08–0:25 | Escalating anime-inspired combat with readable physical exchanges and a decisive energy collision. |
 | Defeat | 0:25–0:40 | The black wolf falls; the white wolf remains. |
 | Exile | 0:40–1:00 | The black wolf is cast out into the void. |
 | Isolation | 1:00–1:35 | He faces the emptiness and has no one to depend on. |
@@ -118,7 +118,7 @@ The four-part structure below is a proposed production breakdown, not a claim th
 - Keep important subjects and visual information inside mobile-safe framing.
 - Use recurring character and environment reference images wherever the generation tool supports them.
 - Avoid text, logos, watermarks, and baked-in subtitles in generated footage. Add titles and captions during editing.
-- Keep narration clear and intelligible over music and effects.
+- Keep narration clear and intelligible over sound effects.
 - Use purposeful camera movement; avoid motion that obscures the story.
 - Use sound effects to reinforce impacts, forging, energy transfer, wildlife, and environmental transitions.
 - Review every clip for anatomy, character drift, inconsistent scale, unwanted markings, flicker, morphing, and visual artefacts.
@@ -142,7 +142,7 @@ The four-part structure below is a proposed production breakdown, not a claim th
 4. Create or approve character, environment, prop, and effect references.
 5. Write image-generation and animation prompts per shot.
 6. Generate clips and track versions.
-7. Assemble narration, music, sound effects, captions, and transitions.
+7. Assemble narration, sound effects, captions, and transitions.
 8. Review story accuracy, continuity, audio, pacing, and runtime.
 9. Approve the final export.
 10. Prepare title, thumbnail, description, captions, and release record.
@@ -200,13 +200,13 @@ Asset IDs should use the repository's existing conventions. Proposed IDs below a
 | Priority | Asset | ID | Required content |
 |---|---|---|---|
 | Must have | Narrator voice profile | NWW-AUD-001 | Consistent voice, accent, delivery, pronunciation, and pacing reference. |
-| Must have | Series music direction | NWW-AUD-002 | Music palette for conflict, isolation, creation, wonder, and mystery. |
+| Must have | Silence and ambience direction | NWW-AUD-002 | No background music; use environmental sound and deliberate silence. |
 | Must have | Battle sound library | NWW-AUD-003 | Impacts, energy clashes, low-frequency hits, and cosmic ambience. |
 | Must have | Cosmic ambience | NWW-AUD-004 | Void, distant stars, space movement, and atmospheric beds. |
 | Must have | Forging sound library | NWW-AUD-005 | Metal, stone, impacts, energy shaping, and material movement. |
 | Needed | Nature sound library | NWW-AUD-006 | Wind, water, forests, and wildlife. |
 | Needed | Energy and transformation sounds | NWW-AUD-007 | Energy transfer, depletion, shrinking, and pack-bond reveal. |
-| Needed | Audio mix preset | NWW-AUD-008 | Consistent narration/music/effects balance and loudness target. |
+| Needed | Audio mix preset | NWW-AUD-008 | Consistent narration/effects balance and loudness target. |
 
 ### E. Publishing and editing assets
 
@@ -231,7 +231,7 @@ Build only what is needed to complete Short 01 first:
 4. Exile void environment.
 5. Creator isolation and decision poses.
 6. Battle, impact, and cosmic ambience sound assets.
-7. Narrator voice profile and music direction.
+7. Narrator voice profile and silence direction.
 8. Short 01 thumbnail artwork and editing template.
 
 After Short 01 is reviewed, build the planet-forging assets for Short 02. Do not generate every wildlife, human, or later-episode asset prematurely.
@@ -246,7 +246,7 @@ A Short is not ready for release until:
 - Narration is clear and correctly timed.
 - No unapproved power mechanics are implied.
 - Captions are readable on a phone and accurately match narration.
-- Music and effects do not overpower narration.
+- Effects do not overpower narration; no background music.
 - The final runtime is under three minutes.
 - The final export has been watched from beginning to end.
 - Title, description, thumbnail, and release metadata are prepared.
@@ -258,10 +258,10 @@ A Short is not ready for release until:
 | Canon origin story | Draft exists |
 | Creator lore reference | Exists; requires updates from latest canon decisions |
 | YouTube Shorts production plan | Documented here |
-| Short 01 narration | Not started |
-| Short 01 storyboard | Not started |
+| Short 01 narration | Battle preview script drafted |
+| Short 01 storyboard | Battle preview shot plan drafted |
 | Character reference pack | Partially established; white wolf still needed |
-| Animation prompts | Not started for this origin adaptation |
+| Animation prompts | See Short 01 battle production package; rendering pending |
 | Generated clips | Not verified |
 | Edited Shorts | Not started |
 | Published videos | Not verified |
