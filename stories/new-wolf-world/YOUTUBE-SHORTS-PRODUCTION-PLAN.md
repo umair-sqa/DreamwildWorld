@@ -114,7 +114,7 @@ The four-part structure below is a proposed production breakdown, not a claim th
 
 - Canvas: 1080 × 1920, vertical 9:16.
 - Frame rate: 24 or 30 FPS; select one for the project and keep it consistent.
-- Generate short, focused clips, generally 5–8 seconds, then assemble them in the editor.
+- Gemini video generations are limited to 10 seconds per clip. Plan each generation at 10 seconds or less (use shorter clips when a beat needs tighter control), then assemble multiple clips in the editor. Treat 10 seconds as a per-generation ceiling, not the target duration for every shot.
 - Keep important subjects and visual information inside mobile-safe framing.
 - Use recurring character and environment reference images wherever the generation tool supports them.
 - Avoid text, logos, watermarks, and baked-in subtitles in generated footage. Add titles and captions during editing.
