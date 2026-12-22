@@ -58,8 +58,11 @@ Target: 3 × ≤10 seconds, vertical 9:16, approximately 30 seconds; no music. T
 | Black full body | [black-cosmic-wolf-reference.png](black-cosmic-wolf-reference.png) — updated from the existing body reference. |
 | White wolf full body + face | [white-cosmic-wolf-reference.png](white-cosmic-wolf-reference.png) — revised eyes; exact small-star positions may not be readable at body scale. |
 | Shared System Stage eye reference | [cosmic-wolves-seven-star-eyes.png](cosmic-wolves-seven-star-eyes.png) — user-approved close-up design and authoritative star placement for both wolves. |
+| Shared cosmic battlefield | [cosmic-battlefield-background.png](cosmic-battlefield-background.png) — portrait environment plate, violet left / silver-cyan right, sparse asteroid debris, no ground. |
+| Clip 1 opening confrontation | [clip-01-opening-confrontation.png](clip-01-opening-confrontation.png) — portrait establishing frame using the same background and wolf references, black left / white right, no impact. |
+| Clip 2 and Clip 3 starting frames | Pending extraction from the preceding approved video clip; do not fabricate continuity independently. |
 | Challenge, Collision, Decisive Blow source clips | Not generated; browser control failed before submission. |
 | Narration and effects | Not produced; no music permitted. |
 | Assembled master | Not produced or reviewed. |
 
-Use all three updated images together in Gemini. The eye close-up is authoritative for exact star counts because the full-body images do not reliably resolve every small point; check the generated video against it. Do not mark battle video QC complete. See [production status](../production/BATTLE-PRODUCTION-STATUS.md).
+Use all five current references together in Gemini when supported: black body, white body, shared eye design, battlefield plate and opening confrontation. If an input limit applies, prioritize opening confrontation as first frame and the shared eye close-up as identity reference, then supplement with character sheets and background as supported. The eye close-up is authoritative for exact star counts because the full-body images do not reliably resolve every small point; check the generated video against it. Do not mark battle video QC complete. See [production status](../production/BATTLE-PRODUCTION-STATUS.md).

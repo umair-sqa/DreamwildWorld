@@ -6,11 +6,12 @@
 - Opened the user's signed-in Gemini Pro session and verified that the previous Cosmic Wolf Genesis chat contains two black-wolf uploaded references and a separate completed 10-second creation video. That old video is not this battle. Portrait (9:16) Videos mode was visible.
 - Browser UI actions repeatedly failed with `CDP operation exceeded its deadline before command dispatch` and `MCP request timed out`, including direct pointer control after reconnecting. No battle prompt was submitted and no generation quota was confirmed or consumed by this attempt.
 - The user approved a shared seven-rank-star eye pattern and requested updated body references. Both updated body images and the authoritative close-up are checked in under `assets/`. Exact tiny stars are not consistently resolvable at full-body scale; use the shared close-up to enforce the correct 1+3+3 positions. No battle generation using these assets has been verified.
+- Generated and stored two matching portrait stills: `assets/cosmic-battlefield-background.png` (empty environment) and `assets/clip-01-opening-confrontation.png` (black left, white right). Use the opening confrontation as Clip 1's start frame and the environment as continuity reference. Eye pattern is too small to verify in the wide frame; the approved close-up governs.
 - No battle clips, narration, effects or final master exist from this attempt; no final QC was performed.
 
 ## Resume and acceptance gates
 
-1. Upload the three current repository references (black body, white body, approved eye close-up) together; the user may upload manually if browser control is blocked. Verify rank stars against the close-up.
+1. Upload the five current repository references (black body, white body, approved eye close-up, battlefield background, opening confrontation) together when supported; the user may upload manually if browser control is blocked. Verify rank stars against the close-up.
 2. Upload matching references and generate Clip 1, then review; generate Clip 2 and Clip 3 sequentially using preceding endpoint frames where supported. Each generation ≤10 seconds. Preserve black-left/white-right screen direction until motivated camera movement.
 3. Download originals; review for anatomy, character identity, readable impacts, absence of text and music. Assemble near 30 seconds, mix only narration and synchronized battle effects, and check complete export.
 4. Commit the actual source clips, master, references, audio and used prompts. Mark complete only after review.
