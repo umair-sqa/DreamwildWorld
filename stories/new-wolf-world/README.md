@@ -1,7 +1,7 @@
 # New Wolf World: The Exiled Alpha
 
 **Project ID:** `NWW`  
-**Format:** Short-form cinematic fantasy / cosmic mythology  
+**Format:** YouTube Shorts fantasy series / cosmic mythology (AI-generated animation with narration)  
 **Core origin story:** [The Exiled Alpha — World Origin Story](ORIGIN-STORY.md)  
 **Author-only setting notes:** [Creator and Cosmic Wolf Setting Notes](CREATOR-LORE.md)  
 **Pilot production status:** Earlier storyboard documentation exists, but the actual rendered video and release status are unverified.
@@ -42,6 +42,19 @@ The hooded Working Form remains a separate visual reference; do not assume it ap
 ## Legacy pilot material
 
 The existing Episode 01 storyboard files contain an older sequence involving a dying star, a newborn sun, and three orbiting planets. That sequence does **not** represent the canonical origin story above. Treat it as legacy / superseded storyboard material, not as authority for the creator's backstory. Any future adaptation of the origin story must follow [ORIGIN-STORY.md](ORIGIN-STORY.md).
+
+
+## YouTube Shorts production
+
+The origin story is being adapted as a connected four-part YouTube Shorts series, using AI-generated animated scenes with narration. Each video targets approximately 2:00–2:40 and must remain under three minutes after editing.
+
+- [YouTube Shorts production plan and asset checklist](YOUTUBE-SHORTS-PRODUCTION-PLAN.md)
+- Short 01: The Exile
+- Short 02: A World Forged in the Void
+- Short 03: The Gift of the Creator
+- Short 04: The Pack He Never Knew He Created
+
+The production plan defines episode beats, animation/editing standards, approval gates, and the character, environment, prop, visual-effects, audio, and publishing assets required. These are planned deliverables; do not mark generated or released until verified.
 
 ## Tone and production direction
 
