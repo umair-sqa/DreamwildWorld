@@ -1,6 +1,6 @@
 # Cosmic Wolves — cinematic battle preview
 
-Status: production specification; rendered assets and video pending approval. Proposed 24-second vertical 9:16 preview, separate from the existing eight-second creation teaser. No background music.
+Status: older 24-second design retained for reference. Superseded by the 30-second, three-clip production specification. No battle generation has completed. See [current production status](BATTLE-PRODUCTION-STATUS.md). No background music.
 
 ## Visual identity
 Black wolf: approved charcoal-black fur, pitch-black eyes filled with tiny stars, one isolated forehead star, natural embedded starlight concentrated along shoulders, spine and flank, subtle violet-blue nebula wisps. No connecting lines or amber irises. White wolf: proposed snow-white fur, pitch-black star-filled eyes, powerful quadrupedal silhouette; no additional markings until approved. Both are Cosmic class, System Stage, seven bright rank stars (author-only; do not narrate). Keep scale, anatomy and identity consistent. No invented named abilities.

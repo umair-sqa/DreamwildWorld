@@ -48,3 +48,17 @@ The source storyboards reference images, but the actual approved source image fi
 - Two rocky planets; one blue ocean planet.
 - Reuse the same planet identity, relative scale, and orbital arrangement between Clips 1B and 1C.
 - Overall palette: void black/navy, cyan energy, warm creation gold, violet cosmic dust, and restrained white/pale-gold starlight embedded in the wolf's fur.
+
+## Cosmic Wolves battle preview — production attempt 2026-12-23
+
+Target: 3 × ≤10 seconds, vertical 9:16, approximately 30 seconds; no music. The earlier creation pilot assets above are not battle footage.
+
+| Asset | Status |
+|---|---|
+| Black full body and face references | Located in an existing [Gemini conversation](https://gemini.google.com/app/0a67796b40594da7); visually inspected as thumbnails. Binary export and reuse in the battle generation are pending. |
+| White wolf character sheet | Draft generated and stored at [white-cosmic-wolf-reference.png](white-cosmic-wolf-reference.png); visual approval and exact seven-rank-star verification pending. Not yet uploaded to Gemini. |
+| Challenge, Collision, Decisive Blow source clips | Not generated; browser control failed before submission. |
+| Narration and effects | Not produced; no music permitted. |
+| Assembled master | Not produced or reviewed. |
+
+Do not mark the battle asset lock complete. See [production status](../production/BATTLE-PRODUCTION-STATUS.md).

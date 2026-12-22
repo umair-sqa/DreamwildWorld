@@ -25,5 +25,5 @@ No background music anywhere. Mythic measured narrator; leave the middle clip en
 
 ## Milestones
 1. Written canon and production specification: drafted. Visual references must be generated, reviewed and stored before declaring asset lock.
-2. Gemini access and rendering: deferred by user.
+2. Gemini access verified (signed in, portrait video mode visible); interactive control timed out before submission on 2026-12-23. Rendering is blocked, not complete. Draft white reference generated separately; see [production status](episode-01/production/BATTLE-PRODUCTION-STATUS.md).
 3. Editing and final quality review: pending.
