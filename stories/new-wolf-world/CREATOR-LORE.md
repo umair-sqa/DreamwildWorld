@@ -7,6 +7,7 @@
 - The black wolf and the white wolf were both Cosmic class.
 - Both had reached the System Stage.
 - Each had seven bright stars in his otherwise pitch-black eyes.
+- Both Cosmic Wolves at the System Stage have identical entirely pitch-black eyes containing exactly seven distinct white rank stars per eye: one brightest central star; three smaller inner stars at 12, 4 and 8 o'clock; three outer stars at 2, 6 and 10 o'clock, at a visibly larger radius. The circles are imaginary positioning guides only: no visible rings, connecting lines, colored irises, white sclera, or additional rank stars. This exact arrangement is locked for these two wolves. See [approved eye reference](episode-01/assets/cosmic-wolves-seven-star-eyes.png). No arrangement for other ranks is established here.
 - The number of bright stars in a Cosmic Wolf's eyes signifies rank.
 - These details are setting canon, but the origin-story opening should describe them only as two great Cosmic Wolves colliding. Do not expose the rank/stage information in the opening narration.
 - Do not describe either wolf as one of the strongest or the strongest. No such ranking has been established.
@@ -15,7 +16,7 @@
 
 - Cosmic Wolves have pitch-black eyes. The number of bright stars within them signifies rank.
 - World Wolves have sky-blue eyes.
-- The black creator's current visual reference has star-filled pitch-black eyes, a single soft forehead star, natural starlight embedded in charcoal-black fur, and violet-blue nebula accents. These visual details do not change the underlying eye/rank rule.
+- The black creator's current visual reference has seven-star pitch-black eyes, a single soft forehead star, natural starlight embedded in charcoal-black fur, and violet-blue nebula accents. These visual details do not change the underlying eye/rank rule.
 
 ## The creator's intended pack and unintended outcome
 

@@ -1,12 +1,12 @@
 # Episode 01 — Asset manifest
 
-The source storyboards reference images, but the actual approved source image files are not yet checked into this repository. Add approved assets here when supplied/exported. Do not use this manifest as proof the assets already exist locally.
+The battle's current character reference files are checked in below; other storyboard assets remain pending as listed.
 
 ## Required assets
 
 | Asset ID | Asset | Purpose | Needed for | Status |
 |---|---|---|---|---|
-| NWW-CHAR-01 | Galaxy Wolf — True Form | Character identity reference | Clip 1C and future episodes | Updated visual identity defined; approved image file pending repository check-in |
+| NWW-CHAR-01 | Galaxy Wolf — True Form | Character identity reference | Clip 1C and future episodes | Updated full-body reference stored: [black-cosmic-wolf-reference.png](black-cosmic-wolf-reference.png) |
 | NWW-CHAR-02 | Galaxy Wolf — Working Form (hooded) | Alternate character identity | Future story use; not visible in pilot clips | Referenced in storyboard; source file pending |
 | NWW-ENV-01 | Dying cyan-white star | Clip 1A start frame | Clip 1A | Referenced; source file pending |
 | NWW-ENV-02 | Golden/violet shockwave | Clip 1A end frame | Clip 1A | Referenced; source file pending |
@@ -24,7 +24,7 @@ The source storyboards reference images, but the actual approved source image fi
 **Galaxy Wolf — True Form (current approved design)**
 
 - Colossal wolf with a full, powerful silhouette and dark charcoal-black fur, including legs and paws.
-- Both eyes are entirely pitch black and filled with many tiny, clearly visible white and pale-gold stars. No amber iris, visible pupil, white sclera, or large central star.
+- Both Cosmic Wolves at the System Stage have identical entirely pitch-black eyes containing exactly seven distinct white rank stars per eye: one brightest central star; three smaller inner stars at 12, 4 and 8 o'clock; three outer stars at 2, 6 and 10 o'clock, at a visibly larger radius. The circles are imaginary positioning guides only: no visible rings, connecting lines, colored irises, white sclera, or additional rank stars.
 - One small, soft star sits at the centre of the forehead. It is isolated, with no connecting lines.
 - Natural starlight is embedded within the fur: small soft white and pale-gold stars of varied sizes, appearing to glow from beneath and partly obscured by individual strands.
 - Starlight is densest along the shoulders, spine, and flank, flowing with the direction of the fur like a faint Milky Way. It fades to almost none across the legs and face.
@@ -55,10 +55,11 @@ Target: 3 × ≤10 seconds, vertical 9:16, approximately 30 seconds; no music. T
 
 | Asset | Status |
 |---|---|
-| Black full body and face references | Located in an existing [Gemini conversation](https://gemini.google.com/app/0a67796b40594da7); visually inspected as thumbnails. Binary export and reuse in the battle generation are pending. |
-| White wolf character sheet | Draft generated and stored at [white-cosmic-wolf-reference.png](white-cosmic-wolf-reference.png); visual approval and exact seven-rank-star verification pending. Not yet uploaded to Gemini. |
+| Black full body | [black-cosmic-wolf-reference.png](black-cosmic-wolf-reference.png) — updated from the existing body reference. |
+| White wolf full body + face | [white-cosmic-wolf-reference.png](white-cosmic-wolf-reference.png) — revised eyes; exact small-star positions may not be readable at body scale. |
+| Shared System Stage eye reference | [cosmic-wolves-seven-star-eyes.png](cosmic-wolves-seven-star-eyes.png) — user-approved close-up design and authoritative star placement for both wolves. |
 | Challenge, Collision, Decisive Blow source clips | Not generated; browser control failed before submission. |
 | Narration and effects | Not produced; no music permitted. |
 | Assembled master | Not produced or reviewed. |
 
-Do not mark the battle asset lock complete. See [production status](../production/BATTLE-PRODUCTION-STATUS.md).
+Use all three updated images together in Gemini. The eye close-up is authoritative for exact star counts because the full-body images do not reliably resolve every small point; check the generated video against it. Do not mark battle video QC complete. See [production status](../production/BATTLE-PRODUCTION-STATUS.md).
