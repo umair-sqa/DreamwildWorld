@@ -13,7 +13,7 @@ Introduce the scale and mystery of the setting, show the birth of a new star sys
 
 ## Story in one paragraph
 
-A lone cyan-white star reaches the end of its life. It collapses inward until its light compresses into a brilliant point, then bursts into a vast golden and violet shockwave. The cosmic dust clears to reveal a newly ignited golden sun. Three worlds settle into elegant orbits around it: two rocky planets and one blue ocean world. The camera begins to pull back and tilt upward. The newborn system becomes small in the frame as a colossal dark-furred wolf emerges above it, golden eyes glowing and constellation-like markings shimmering across his body. He watches over the system: the exiled alpha, maker of a new world.
+A lone cyan-white star reaches the end of its life. It collapses inward until its light compresses into a brilliant point, then bursts into a vast golden and violet shockwave. The cosmic dust clears to reveal a newly ignited golden sun. Three worlds settle into elegant orbits around it: two rocky planets and one blue ocean world. The camera begins to pull back and tilt upward. The newborn system becomes small in the frame as a colossal dark-furred wolf emerges above it, pitch-black eyes filled with tiny stars, a single soft forehead star, and natural starlight embedded in his fur. He watches over the system: the exiled alpha, maker of a new world.
 
 ## Clip breakdown
 
@@ -47,7 +47,7 @@ The storyboard supplies these lines, with one version estimating ~20 seconds eve
 - The planetary set is specifically two rocky worlds plus one blue ocean world.
 - The golden sun remains the focal light source once it is formed.
 - Clip 1C should begin visually compatible with Clip 1B's ending frame.
-- The Galaxy Wolf is dark-furred with bright golden/amber eyes and luminous constellation markings.
+- The Galaxy Wolf follows the approved True Form asset manifest: star-filled pitch-black eyes, isolated forehead star, and embedded starlight. No amber irises or connecting lines.
 - Keep the wolf visually imposing and still; the camera movement reveals scale.
 - Do not add extra planets, rings, text, symbols, ships, characters, or random structures unless later approved.
 - Avoid changing the wolf's fur colour, eye colour, silhouette, or marking pattern between reference shots.
