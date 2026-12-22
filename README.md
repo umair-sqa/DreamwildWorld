@@ -1,70 +1,50 @@
 # DreamwildWorld
 
-**DreamwildWorld is a multi-story video universe and production-tracking repository.** It is designed to manage several independent fantasy, mythology, creature, and cinematic short-form stories, each with its own canon, characters, episodes, assets, prompts, and release history.
+**DreamwildWorld is a multi-story video universe and production-tracking repository.** It manages several independent fantasy, mythology, creature, and cinematic short-form stories. Each story has its own canon, characters, episodes, assets, prompts, and release history.
 
-This repository is the source of truth for planning and tracking what we make and publish. A story can have one standalone short or grow into a long-running series. Stories must remain independent unless a crossover is deliberately approved.
+A story can be a standalone short or grow into a series. Stories remain independent unless a crossover is explicitly approved.
 
-## Stories in development
+## Story catalogue
 
-| Story ID | Story / series | Current status | Entry point |
+| Story ID | Story / series | Status | Entry point |
 |---|---|---|---|
-| `NWW` | New Wolf World: The Exiled Alpha | Pilot documentation established; render/release unverified | [Story folder](stories/new-wolf-world/README.md) |
+| NWW | New Wolf World: The Exiled Alpha | Pilot documentation established; render/release unverified | [Story folder](stories/new-wolf-world/README.md) |
 
-Add every new story as its own folder under `stories/`. Do not place unrelated story material in the New Wolf World folder.
-
-## How the repository is organized
+## Repository structure
 
 ```
 stories/
-  README.md                       # All-story index and rules
-  _template/                      # Copy this for each new story
-  new-wolf-world/                 # One independent story/series
-    README.md                     # Story bible and canon
-    characters/
-    world/
-    arcs/
+  README.md
+  _template/
+  new-wolf-world/
+    README.md
     episode-01/
-      EPISODE.md
-      prompts/
-      assets/
-      scripts/
-      production/
-      review/
-assets/                           # Shared channel-wide assets only
-prompts/                          # Global reusable prompt guidance
-production/                       # Cross-project workflow and standards
-releases/                         # Cross-story release calendar / archive
+assets/             # Channel-wide assets only
+prompts/            # Global prompt guidance
+production/         # Cross-project workflow and standards
+releases/           # Channel-wide release tracking
 ```
 
-Each story owns its story-specific assets, prompt history, scripts, and continuity. The root `assets/` folder is only for channel-level items such as branding, title cards, and common production overlays.
+Every new story gets its own folder under `stories/`. Story-specific characters, world rules, prompts, assets, scripts, and releases stay inside that folder.
 
-## Story and episode IDs
+## IDs
 
-- Story IDs are short, stable identifiers such as `NWW`.
-- Episode IDs use `STORYID-EP###`, for example `NWW-EP001`.
-- Arc IDs use `STORYID-ARC##`, for example `NWW-ARC01`.
-- Asset IDs use `STORYID-CHAR-###`, `STORYID-ENV-###`, or `STORYID-PROP-###`.
-- Never reuse an ID, even if an episode or asset is cancelled.
+- Story: `NWW`
+- Episode: `NWW-EP001`
+- Arc: `NWW-ARC01`
+- Assets: `NWW-CHAR-001`, `NWW-ENV-001`, `NWW-PROP-001`
 
-## Production status vocabulary
+Never reuse IDs.
+
+## Status vocabulary
 
 `idea` → `development` → `assets-in-progress` → `ready-to-generate` → `generating` → `editing` → `review` → `approved` → `scheduled` → `released`.
 
-Use `on-hold` or `cancelled` when appropriate. A written plan is not proof that an asset has been generated, a video edited, or a release published.
-
-## Production principles
-
-- One folder per story; one folder per episode.
-- Keep approved canon separate from drafts and experiments.
-- Save the exact prompt, model, settings, reference assets, and output for every generation attempt.
-- Track each clip and asset independently, then track the assembled episode.
-- Record actual publication URLs and dates. Do not mark a video released without evidence.
-- Large video files should use Git LFS or external storage; commit a manifest with filename, checksum, dimensions, duration, and storage location.
-- Never commit API keys, credentials, or private account data.
+Use `on-hold` or `cancelled` where appropriate. A written plan is not proof that a video was generated or published.
 
 ## Start here
 
-- [All stories and story creation rules](stories/README.md)
+- [All stories and creation rules](stories/README.md)
 - [New story template](stories/_template/README.md)
 - [Production workflow](production/WORKFLOW.md)
 - [Production status board](production/STATUS-BOARD.md)
