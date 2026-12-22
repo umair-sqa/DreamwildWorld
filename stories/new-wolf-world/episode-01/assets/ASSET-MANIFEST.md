@@ -1,12 +1,12 @@
 # Episode 01 — Asset manifest
 
-The source storyboards reference images but the actual source image files are not yet checked into this repository. Add approved assets here when supplied/exported. Do not use this manifest as proof the assets already exist locally.
+The source storyboards reference images, but the actual approved source image files are not yet checked into this repository. Add approved assets here when supplied/exported. Do not use this manifest as proof the assets already exist locally.
 
 ## Required assets
 
 | Asset ID | Asset | Purpose | Needed for | Status |
 |---|---|---|---|---|
-| NWW-CHAR-01 | Galaxy Wolf — True Form | Character identity reference | Clip 1C and future episodes | Referenced in storyboard; source file pending |
+| NWW-CHAR-01 | Galaxy Wolf — True Form | Character identity reference | Clip 1C and future episodes | Updated visual identity defined; approved image file pending repository check-in |
 | NWW-CHAR-02 | Galaxy Wolf — Working Form (hooded) | Alternate character identity | Future story use; not visible in pilot clips | Referenced in storyboard; source file pending |
 | NWW-ENV-01 | Dying cyan-white star | Clip 1A start frame | Clip 1A | Referenced; source file pending |
 | NWW-ENV-02 | Golden/violet shockwave | Clip 1A end frame | Clip 1A | Referenced; source file pending |
@@ -21,17 +21,24 @@ The source storyboards reference images but the actual source image files are no
 
 ## Visual identity lock
 
-**Galaxy Wolf — True Form**
-- Huge wolf silhouette, dark charcoal/black fur.
-- Bright amber/golden eyes.
-- Luminous, restrained star/constellation markings through the fur.
-- Cosmic nebulae and galaxies surrounding or flowing through the silhouette.
-- Majestic, ancient, controlled posture. Avoid a cute/cartoon look.
+**Galaxy Wolf — True Form (current approved design)**
+
+- Colossal wolf with a full, powerful silhouette and dark charcoal-black fur, including legs and paws.
+- Both eyes are entirely pitch black and filled with many tiny, clearly visible white and pale-gold stars. No amber iris, visible pupil, white sclera, or large central star.
+- One small, soft star sits at the centre of the forehead. It is isolated, with no connecting lines.
+- Natural starlight is embedded within the fur: small soft white and pale-gold stars of varied sizes, appearing to glow from beneath and partly obscured by individual strands.
+- Starlight is densest along the shoulders, spine, and flank, flowing with the direction of the fur like a faint Milky Way. It fades to almost none across the legs and face.
+- No gold connecting lines, constellation diagrams, geometric patterns, cracks, or linework on the body, legs, or face.
+- Violet, indigo, and blue nebula wisps remain subtle accents around the mane and tail.
+- Majestic, ancient, controlled expression and calm three-quarter stance. Avoid a cute/cartoon look.
+- Character-reference framing: vertical 9:16, full body visible from ears to paws, with breathing room around the mane, tail, ears, and paws against a plain dark-grey background.
+
+**Supersession note:** This True Form design replaces the earlier storyboard description of bright amber/golden eyes and luminous constellation-like connecting lines. Those older details are obsolete for the current character reference and must not be reintroduced in new image or video prompts.
 
 **Galaxy Wolf — Working Form**
 - Hooded wolf-like figure in a deep blue cloak/robe.
 - Ornate gold trim and detailing.
-- Keep the design recognizably related to the true form.
+- Keep the design recognizably related to the True Form.
 - Do not assume this form appears in Episode 01; it is a reference for broader story development.
 
 ## World asset identity lock
@@ -40,4 +47,4 @@ The source storyboards reference images but the actual source image files are no
 - Worlds: exactly three in the pilot system.
 - Two rocky planets; one blue ocean planet.
 - Reuse the same planet identity, relative scale, and orbital arrangement between Clips 1B and 1C.
-- Overall palette: void black/navy, cyan energy, warm creation gold, violet cosmic dust, small white constellation highlights.
+- Overall palette: void black/navy, cyan energy, warm creation gold, violet cosmic dust, and restrained white/pale-gold starlight embedded in the wolf's fur.
