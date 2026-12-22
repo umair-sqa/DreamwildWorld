@@ -60,7 +60,7 @@ Then he erased their memories of their previous home and of being brought to thi
 
 They would believe they had always belonged there.
 
-The wolf did not understand what the energy he had given them would eventually become. He did not foresee the power it would awaken or the consequences it would have for the people who received it.
+The energy he gave them would enable them to transform into full-bodied wolves. The wolf did not understand what the energy he had given them would eventually become. He did not foresee the power it would awaken or the consequences it would have for the people who received it.
 
 Unbeknownst to him, every person who received that energy would become part of his pack.
 
