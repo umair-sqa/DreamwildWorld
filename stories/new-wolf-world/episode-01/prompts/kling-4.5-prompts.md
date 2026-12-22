@@ -32,10 +32,10 @@ No text, no captions, no logos, no watermark, no border, no letterboxing. No ext
 
 **Prompt**
 
-9:16 vertical epic cosmic-scale reveal, highly detailed cinematic composition. Begin with the newly formed golden sun and the same three orbiting planets visible in the lower portion of the frame. The camera slowly pulls back and tilts upward to reveal a colossal Galaxy Wolf towering above the star system. The wolf has dark charcoal-black fur, luminous golden/amber eyes, and subtle glowing constellation lines and star-like markings across its fur. Flowing galaxies, nebulae, and delicate spiral-galaxy forms are visible around and behind the wolf. The wolf remains majestic and still while the camera reveals its enormous scale. Maintain the exact same solar-system design and planet identities from the preceding clip. Smooth cinematic camera movement, volumetric lighting, deep cosmic background. No text, no watermark, no letterboxing.
+9:16 vertical epic cosmic-scale reveal, highly detailed cinematic composition. Begin with the newly formed golden sun and the same three orbiting planets visible in the lower portion of the frame. The camera slowly pulls back and tilts upward to reveal a colossal Galaxy Wolf towering above the star system. The wolf has dark charcoal-black fur, pitch-black eyes filled with tiny stars, one isolated soft forehead star, and natural starlight embedded in the fur along shoulders, spine and flank; no connecting lines or amber irises. Flowing galaxies, nebulae, and delicate spiral-galaxy forms are visible around and behind the wolf. The wolf remains majestic and still while the camera reveals its enormous scale. Maintain the exact same solar-system design and planet identities from the preceding clip. Smooth cinematic camera movement, volumetric lighting, deep cosmic background. No text, no watermark, no letterboxing.
 
 **Start reference:** The established sun and the same three planets in orbit.  
-**End reference:** Full majestic reveal of the Galaxy Wolf looming above the small solar system, golden eyes and constellation markings visible.
+**End reference:** Full majestic reveal of the Galaxy Wolf looming above the small solar system, star-filled black eyes and embedded starlight visible.
 
 **Sound cue:** Vast low cosmic rumble → single ethereal chime → lingering resonant space reverb.
 
