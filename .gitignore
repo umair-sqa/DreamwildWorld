@@ -1,0 +1,10 @@
+# Local renders and temporary exports
+renders/
+temp/
+*.tmp
+.DS_Store
+
+# Local secrets
+.env
+.env.*
+!.env.example
