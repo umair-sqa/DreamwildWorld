@@ -1,79 +1,51 @@
 # New Wolf World: The Exiled Alpha
 
-**Project ID:** `NWW`
-**Format:** Short-form cinematic fantasy / cosmic mythology
-**Pilot:** Episode 01 — *The First Flame* (also called *The Dying Star* / *The Cosmic Alpha* in earlier boards)
-**Pilot production status:** Documented from saved storyboards; final rendered video and release status are not verified.
-**Series status:** Pilot concept established. Season/series continuation, character names, world rules, and future episode list remain to be developed.
+**Project ID:** `NWW`  
+**Format:** Short-form cinematic fantasy / cosmic mythology  
+**Core origin story:** [The Exiled Alpha — World Origin Story](ORIGIN-STORY.md)  
+**Author-only setting notes:** [Creator and Cosmic Wolf Setting Notes](CREATOR-LORE.md)  
+**Pilot production status:** Earlier storyboard documentation exists, but the actual rendered video and release status are unverified.
 
 ## Logline
 
-An exiled cosmic alpha witnesses the death of a star. From its destruction, a new sun and worlds are born. As the camera pulls back, the true scale of the observer is revealed: a colossal Galaxy Wolf, destined to create a world of his own.
+After losing a battle against another great Cosmic Wolf, a proud black wolf is exiled with no one and nothing to depend on but himself. He travels across the universe, gathers the materials and living things needed to build a planet, and creates a home where he hopes to establish a new kind of pack: World Wolves. He brings humans from another world, gives them some of his energy and knowledge, and erases their memories of their former home. Unaware of what his gift will become, he shrinks himself and rests. His pack has already been created without his knowledge.
 
-## Core premise currently shown in the pilot
+## Canon foundation
 
-The saved visual material presents a mythic, cosmic-scale wolf who has been exiled. He watches over a newborn star system and is framed as the maker of a new world. One reference board calls him “the exiled Alpha”; another describes him as “once a Cosmic Alpha, now an exile.” The reason for his exile, his former order, his personality, his powers, and what happens after the creation are not yet defined in the available material.
+The origin story is defined in [ORIGIN-STORY.md](ORIGIN-STORY.md). Keep its sequence and dramatic irony intact:
 
-Do not treat invented explanations for these gaps as established canon. Record future decisions in the story bible when approved.
+1. Two great Cosmic Wolves collide in battle. The black wolf falls and is exiled.
+2. Once proud, he is left with no place to belong and can depend on no one but himself.
+3. He decides to create a new kind of pack and travels the universe for a suitable location and materials.
+4. Asteroids and meteoroids provide foundation stones and useful materials such as iron, gold, and other minerals. He also gathers matter from fallen stars and whatever else he can use.
+5. He brings trees, plants, and animals from other worlds to establish the planet's ecosystems.
+6. He brings humans from another world, gives them some of his energy and survival knowledge, then erases their memories of their previous world and arrival.
+7. He does not know that the energy will become a great power or that everyone who received it will unknowingly become part of his pack.
+8. The creation exhausts him. He shrinks himself and rests, unaware that his pack already exists.
 
-## Pilot continuity / canon anchors
+## Details reserved for later revelation
 
-- The central character is the **Galaxy Wolf**, also titled the **Cosmic Alpha** and **Exiled Alpha**.
-- Two visual modes are present:
-  - **True Form:** a colossal dark-furred cosmic wolf, glowing golden/amber eyes, luminous constellation-like markings, galaxies and nebulae flowing around or within the silhouette.
-  - **Working Form:** a hooded wolf-like figure in a dark blue cloak/robe with ornate gold trim and accents.
-- The pilot opens with a dying cyan-white star.
-- The star collapses inward and erupts into a golden/violet shockwave.
-- A new golden sun appears.
-- Three planets are shown in orbit: two rocky bodies and one blue ocean world.
-- The final reveal shows the Galaxy Wolf towering above / watching the system.
-- Tone: mysterious, majestic, cosmic, melancholic-to-hopeful.
-- Visual approach: cinematic, high-detail, realistic cosmic VFX with anime-realistic character art. Maintain consistent wolf design and palette.
-- No on-screen text, watermark, or letterboxing inside generated clips. Add titles in post-production if needed.
+The exact class, stage, and rank of the two wolves are recorded in [CREATOR-LORE.md](CREATOR-LORE.md), not in the opening narration. Both were Cosmic class, System Stage, with seven bright stars in their eyes. The number of stars signifies rank.
 
-## Naming note
+- Cosmic Wolves have pitch-black eyes containing bright stars.
+- World Wolves have sky-blue eyes.
+- The creator intended to make a pack of World Wolves.
+- The unintended connection between the humans who received his energy and his pack must remain hidden until the appropriate reveal.
+- Do not invent missing mechanics for the New Wolf power system. Its existing documentation remains authoritative.
 
-The saved production boards use several labels for the same pilot:
-- `The Exiled Alpha` — package/series subtitle
-- `The First Flame` — one Episode 01 title
-- `The Dying Star` — the opening clip / alternate episode heading
-- `The Cosmic Alpha` — another Episode 01 label
+## Galaxy Wolf — current visual identity
 
-**Proposed working convention:** Series = *New Wolf World: The Exiled Alpha*; Episode 01 = *The First Flame*; Clip 1A = *The Dying Star*. This is an organizing proposal, not a confirmed final branding decision.
+The creator's True Form is a colossal charcoal-black wolf with pitch-black eyes filled with many tiny stars, one small soft star at the centre of the forehead, and natural white/pale-gold starlight embedded in the fur. Starlight is densest along the shoulders, spine, and flank, fading to almost none on the legs and face. Violet-blue nebula wisps accent the mane and tail. There are no gold connecting lines or geometric constellation patterns. See the [asset manifest](episode-01/assets/ASSET-MANIFEST.md) for the complete visual lock.
 
-## Pilot metadata
+The hooded Working Form remains a separate visual reference; do not assume it appears in the origin story unless planned.
 
-| Field | Value |
-|---|---|
-| Episode | 01 |
-| Working title | The First Flame |
-| Alternate labels in source boards | The Dying Star; The Cosmic Alpha |
-| Total duration | Approximately 8 seconds |
-| Aspect ratio | 9:16 vertical |
-| Resolution target | 1080 × 1920 |
-| Generation model shown in references | Kling 4.5 |
-| Clips | 3 |
-| Clip durations | 2.5s + 2.5s + 3.0s |
-| Visual style | Cinematic, high-detail, realistic cosmic VFX / anime-realistic wolf |
-| On-screen text | None in generated footage |
-| Watermark / letterboxing | None |
+## Legacy pilot material
 
-## Episode contents
+The existing Episode 01 storyboard files contain an older sequence involving a dying star, a newborn sun, and three orbiting planets. That sequence does **not** represent the canonical origin story above. Treat it as legacy / superseded storyboard material, not as authority for the creator's backstory. Any future adaptation of the origin story must follow [ORIGIN-STORY.md](ORIGIN-STORY.md).
 
-- `episode-01/EPISODE.md` — story, clip sequence, prompts, narration, audio and production checklist
-- `episode-01/assets/ASSET-MANIFEST.md` — expected references and generated files
-- `episode-01/prompts/kling-4.5-prompts.md` — clip prompts in copy-ready form
-- `episode-01/scripts/narration.md` — timing-aligned narration
-- `episode-01/production/EDIT-PLAN.md` — assembly/export workflow
-- `episode-01/review/REVIEW.md` — review findings and release gate
+## Tone and production direction
 
-## Future development questions
-
-These are open story decisions, not assumptions:
-1. Why was the Galaxy Wolf exiled, and by whom?
-2. Is he creating a single planet, a complete star system, or an entire universe?
-3. What is the name and nature of the world he creates?
-4. Does the hooded working form represent his ordinary form, a disguise, or an avatar?
-5. Does he create life, or only the physical world?
-6. What threatens or complicates this new beginning?
-7. Is the series narrated as a myth, or does the wolf eventually speak and act directly?
+- Mysterious, majestic, cosmic, and melancholic-to-hopeful.
+- Cinematic, high-detail cosmic environments and realistic fantasy character art.
+- Vertical 9:16 for short-form video where applicable.
+- No on-screen text, watermark, or letterboxing inside generated footage. Add titles in post-production if needed.
