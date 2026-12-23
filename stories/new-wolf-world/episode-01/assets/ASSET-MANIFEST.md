@@ -66,3 +66,9 @@ Target: 3 × ≤10 seconds, vertical 9:16, approximately 30 seconds; no music. T
 | Assembled master | Not produced or reviewed. |
 
 Use all five current references together in Gemini when supported: black body, white body, shared eye design, battlefield plate and opening confrontation. If an input limit applies, prioritize opening confrontation as first frame and the shared eye close-up as identity reference, then supplement with character sheets and background as supported. The eye close-up is authoritative for exact star counts because the full-body images do not reliably resolve every small point; check the generated video against it. Do not mark battle video QC complete. See [production status](../production/BATTLE-PRODUCTION-STATUS.md).
+
+## Grounded anime action revision — current battle direction
+
+- [Anime grounded opening keyframe](clip-01-anime-grounded-keyframe.jpg) — new portrait cel-shaded frame, anchored on asteroid terrain, replacing the floating confrontation for this battle test. Existing design references remain authoritative; seven individual stars are not fully verifiable at wide framing.
+- [Revised generation prompt](../production/CLIP-01-ANIME-ACTION-PROMPT.md) — actual galloping, staggered actions, camera cuts and a pre-impact endpoint. Do not upload the old floating confrontation or empty void plate for this test.
+- Earlier user-generated tests were rejected for floating, mirrored action, static camera and incorrect eyes. Regeneration is pending: browser upload interaction timed out; no new video submitted.

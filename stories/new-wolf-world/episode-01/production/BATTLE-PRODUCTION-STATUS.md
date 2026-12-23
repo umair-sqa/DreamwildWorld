@@ -17,3 +17,7 @@
 4. Commit the actual source clips, master, references, audio and used prompts. Mark complete only after review.
 
 Authoritative 30-second shot spec: [SHORT-01-BATTLE-PRODUCTION.md](../../SHORT-01-BATTLE-PRODUCTION.md). Newer production request adds “Neither yielded.” in Clip 2 only if it does not obscure impact sounds; final line is “When the battle ended, the black wolf had fallen. His exile had begun.”
+
+## Grounded action revision (supersedes the floating staging)
+
+**Status: new keyframe prepared; regeneration blocked at browser upload.** Three prior user-provided 10s Gemini results were visually reviewed and rejected. The newest direction explicitly uses a solid asteroid plateau for physical paw contact and a cel-shaded anime keyframe. Do not reuse the old floating opening as a video start. The signed-in Gemini Pro conversation was reachable but both semantic and alternate upload-button interactions timed out before dispatch. No additional generation was submitted. See [revised clip 1 prompt](CLIP-01-ANIME-ACTION-PROMPT.md). No approved footage or final master exists.
