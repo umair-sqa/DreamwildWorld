@@ -5,7 +5,8 @@
 **Format:** YouTube Shorts, under 3 minutes per video  
 **Visual production:** AI-generated animated scenes with narration  
 **Status:** Production plan; scripts, generated footage, and release are not yet approved or verified  
-**Index of current documents for each video:** [VIDEO-INDEX.md](VIDEO-INDEX.md)
+**Index of current documents for each video:** [VIDEO-INDEX.md](VIDEO-INDEX.md)  
+**Shot-by-shot specs for every Short:** [shots/](shots/README.md). The beat tables below are the outline; the shot files are what you generate from.
 
 ## 1. Production objective
 

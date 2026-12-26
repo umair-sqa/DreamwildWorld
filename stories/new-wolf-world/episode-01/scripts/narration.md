@@ -13,9 +13,21 @@ Narration is recorded separately, never generated inside clips. Mythic, measured
 
 "Challenged" is framing only. The cause of the battle is not established and must not be explained.
 
-## Rest of Short 01 (0:30–2:20)
+## Rest of Short 01 (0:30–2:15) — first draft, needs Umair's approval
 
-Not written yet. Follow the beats in the [Shorts plan](../../YOUTUBE-SHORTS-PRODUCTION-PLAN.md#short-01--the-exile): exile, isolation, the decision to build a new kind of pack, and turning toward the universe. About 260–310 spoken words fit a full Short at a natural pace, including the battle lines above.
+Each line, its start time and the shot it sits on are in the [shot spec](../../shots/SHORT-01-THE-EXILE.md). The lines are adapted from [ORIGIN-STORY.md](../../ORIGIN-STORY.md):
+
+| Shot | Starts | Line |
+|---|---|---|
+| S01-04 | 0:33 | "The black wolf had once stood proud." |
+| S01-05 | 0:39.5 | "Now he was nothing in the eyes of the world he had lost." |
+| S01-06 | 0:48 | "He had not even a place to belong." |
+| S01-08 | 1:01 | "He was alone, with no one and nothing to depend on but himself." |
+| S01-11 | 1:26 | "Then he turned his thoughts towards a different future." |
+| S01-12 | 1:34 | "He wanted to create a new kind of pack." |
+| S01-14 | 1:50 | "He would make a world of his own," |
+| S01-15 | 1:57 | "a home for the World Wolves he hoped would become his pack." |
+| S01-16 | 2:11.5 | "He did not yet know what that pack would become." |
 
 ## Retired lines
 
