@@ -82,7 +82,7 @@ Do not assume this exact input count is supported by every model. Confirm the se
 
 **What happened**
 
-The pilot concept was divided into three distinct visual beats: the dying star, the birth of the sun and planets, and the Galaxy Wolf reveal.
+The pilot concept (the since-superseded First Flame pilot) was divided into three distinct visual beats: the dying star, the birth of the sun and planets, and the Galaxy Wolf reveal.
 
 **Lesson**
 
@@ -154,6 +154,60 @@ A visually attractive frame can still come from a clip with flicker, distorted a
 **Prevention rule**
 
 Review the full rendered clip in motion. Check the opening, middle, ending, subject consistency, camera movement, artifacts, and whether the intended action actually happens. Approve the video asset, not just its thumbnail.
+
+---
+
+### LSN-007 — Staging that reads well as a still can fail in motion: ground the action
+
+**Date:** 2026-12-23 (recorded 2026-12-26)  
+**Story / episode:** New Wolf World — EP01 battle preview, Clip 1  
+**Category:** Video generation / Prompt writing  
+**Status:** Process rule established
+
+**What happened**
+
+Three 10-second Gemini tests of the opening charge, generated from a floating confrontation frame in an empty void, were reviewed and rejected.
+
+**Impact**
+
+Three generations were spent with no usable footage, and the opening had to be redesigned.
+
+**Root cause**
+
+Recorded rejection reasons: the wolves floated, the action was mirrored, the camera stayed static, and the eyes were wrong. The floating, symmetrical start frame likely invited a held face-off instead of real movement (unconfirmed).
+
+**Prevention rule**
+
+For combat, give the wolves solid ground and describe physical action beat by beat (footfalls, weight shifts, staggered timing, camera cuts). Use a start frame that already shows anticipation and contact with the ground. Check eyes against the approved close-up on every clip.
+
+**Related files / links**
+
+[Clip 1 prompt](stories/new-wolf-world/episode-01/production/CLIP-01-ANIME-ACTION-PROMPT.md) · [grounded keyframe](stories/new-wolf-world/episode-01/assets/clip-01-anime-grounded-keyframe.jpg) · [production status](stories/new-wolf-world/episode-01/production/BATTLE-PRODUCTION-STATUS.md)
+
+---
+
+### LSN-008 — Retire old instructions in the same change that sets a new direction
+
+**Date:** 2026-12-26  
+**Story / episode:** New Wolf World — EP01  
+**Category:** Repository and file management  
+**Status:** Process rule established
+
+**What happened**
+
+New directions (canon origin story, no music, 30-second battle preview, grounded anime staging) were added in new files while older files still read as current: the First Flame pilot's orchestral score and Kling prompts, a 24-second battle design, and the floating staging. An editor could not tell which instructions to follow.
+
+**Impact**
+
+The repository was judged not ready for editing until the documents were reconciled.
+
+**Prevention rule**
+
+Each story keeps a `VIDEO-INDEX.md` naming the one current document per video. When a direction changes, update the index and move every replaced file into an `_superseded/` folder with a banner, in the same commit or pull request. Never leave two "current" instructions for the same video.
+
+**Related files / links**
+
+[New Wolf World video index](stories/new-wolf-world/VIDEO-INDEX.md)
 
 ## Reusable mistake / lesson template
 

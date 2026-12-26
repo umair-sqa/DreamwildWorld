@@ -8,7 +8,7 @@ A story can be a standalone short or grow into a series. Stories remain independ
 
 | Story ID | Story / series | Status | Entry point |
 |---|---|---|---|
-| NWW | New Wolf World: The Exiled Alpha | Pilot documentation established; render/release unverified | [Story folder](stories/new-wolf-world/README.md) |
+| NWW | New Wolf World: The Exiled Alpha | Short 01 battle preview in pre-production; nothing released | [Story folder](stories/new-wolf-world/README.md) · [Video index](stories/new-wolf-world/VIDEO-INDEX.md) |
 
 ## Repository structure
 
@@ -44,6 +44,7 @@ Use `on-hold` or `cancelled` where appropriate. A written plan is not proof that
 
 ## Start here
 
+- **Making or editing a video:** open that story's video index first (New Wolf World: [VIDEO-INDEX.md](stories/new-wolf-world/VIDEO-INDEX.md)). It names the one current document for each video; files in `_superseded/` folders are history only.
 - [All stories and creation rules](stories/README.md)
 - [New story template](stories/_template/README.md)
 - [Production workflow](production/WORKFLOW.md)

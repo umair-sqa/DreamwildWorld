@@ -1,3 +1,9 @@
+> **SUPERSEDED. Do not use for production.**
+> This file belongs to the old Episode 01 pilot "The First Flame" (dying star, new sun, three planets, wolf reveal; about 8 seconds; Kling 4.5; orchestral score). That pilot does not follow the canon origin story and was replaced by Short 01 "The Exile", whose opening is the 30-second Cosmic Wolves battle preview. Its music, Kling prompts, star-system scenes and 8-second runtime are all out of date.
+> Current instructions for every video: [VIDEO-INDEX.md](../../../VIDEO-INDEX.md). Kept for history only (moved here on 2026-12-26).
+
+---
+
 # Kling 4.5 — Episode 01 prompts
 
 Use each prompt as a separate generation. Set the project to 9:16 vertical, 1080 × 1920 target. The source boards specify approximately 2.5s, 2.5s, and 3.0s. Use image references for the start/end frames wherever possible.

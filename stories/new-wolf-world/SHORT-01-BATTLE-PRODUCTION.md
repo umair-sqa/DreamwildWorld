@@ -1,33 +1,66 @@
-# The Exile — battle preview production package
-Status: updated full-body character references and user-approved eye design are stored; battle rendering and final review pending. Supersedes legacy First Flame pilot for this origin adaptation.
+# The Exile — battle preview creative spec (current)
 
-## Character reference specifications
-Black: charcoal-black quadrupedal wolf, pitch-black eyes with the fixed seven-star System Stage arrangement, one soft forehead star, embedded natural white/pale-gold starlight concentrated on spine and shoulders, subtle indigo nebula mane and tail. No gold lines or amber irises.
-White (proposed pending visual approval): equally colossal ivory-white quadrupedal wolf, pitch-black eyes with the same fixed seven-star arrangement, silver-blue rim light, no markings or armor. Same anatomical scale as black. Neither transforms into humanoid form.
-Use [black full-body](episode-01/assets/black-cosmic-wolf-reference.png), [white full-body](episode-01/assets/white-cosmic-wolf-reference.png), and [approved shared eye close-up](episode-01/assets/cosmic-wolves-seven-star-eyes.png). Both Cosmic Wolves at the System Stage have identical entirely pitch-black eyes containing exactly seven distinct white rank stars per eye: one brightest central star; three smaller inner stars at 12, 4 and 8 o'clock; three outer stars at 2, 6 and 10 o'clock, at a visibly larger radius. The circles are imaginary positioning guides only: no visible rings, connecting lines, colored irises, white sclera, or additional rank stars. The close-up governs exact placement when full-body stars are too small to resolve. Side references and matching post-battle states remain pending. Keep black's damage to disheveled fur and dimmed aura; no gore. White design and effects are proposed artistic choices, not new lore.
+**Video:** NWW-EP01 battle preview, the first 30 seconds of Short 01 "The Exile" and a standalone teaser  
+**Status (2026-12-26):** references stored; no approved footage. See [production status](episode-01/production/BATTLE-PRODUCTION-STATUS.md).  
+**Index of current documents:** [VIDEO-INDEX.md](VIDEO-INDEX.md)  
+**Editor's working document:** [EDITOR-HANDOFF-BATTLE-PREVIEW.md](episode-01/production/EDITOR-HANDOFF-BATTLE-PREVIEW.md)
 
-## Environment and effects
-Deep navy void, distant starfield, sparse rocky debris for scale. No ground plane. Black aura indigo-violet, white aura silver-cyan; colors are visual identifiers only, not power-system rules. Shockwaves distort nearby dust, not entire galaxies. No named attacks, motives, rank exposition, or invented exile mechanism.
+This file defines what the preview shows and sounds like. The editor handoff turns it into a timeline, cue sheet and export checklist. The three clip prompts are the exact text for generation.
 
-## Polished preview — 30 seconds, 9:16, 24 fps
-Gemini's maximum generation length is 10 seconds per video. Generate three independent clips of 10 seconds each; do not ask Gemini for a longer continuous generation. Use the same approved reference images and end/start frames when supported.
-- 00–10: Wide opposing silhouettes, slow push-in, close eye inserts, both wolves accelerate toward each other. End just before contact. Narration: “When the black Cosmic Wolf was challenged, the heavens became their battlefield.” Sound: faint debris rumble, growls, accelerating rush, then silence.
-- 10–20: Begin on matching approach frame. Physical shoulder collision, recoil, opposing curved trajectories, brief readable claw exchange, then simultaneous energy surge. Wide shot keeps both wolves distinct. Sound: heavy impact, roars, rushing movement, rising energy crackle. No narration.
-- 20–30: Opposing energy fronts meet; brief silence, decisive shockwave. Black tumbles backward into darkness, white remains upright. Hold on black's receding silhouette. Narration: “When the battle ended, the black wolf had fallen. His exile had begun.” Sound: explosive impact, falling debris, fading rumble, silence.
+> **Changed on 2026-12-26.** This spec now uses the grounded asteroid-plateau staging and the cel-shaded anime look from the 2026-12-23 Clip 1 redesign. The earlier floating, no-ground staging in this file is retired, along with the empty void plate and floating opening frame as generation inputs.
 
-## Clip 1 environment and initial frame
+## Format
 
-Use [cosmic battlefield background](episode-01/assets/cosmic-battlefield-background.png) as the environment reference and [opening confrontation](episode-01/assets/clip-01-opening-confrontation.png) as the first frame. Both are portrait 9:16. Maintain deep navy void, violet nebula at left, silver-cyan nebula at right, sparse floating rock debris, no ground or planets. Black wolf left, white wolf right, comparable scale and separated. Use a gentle cinematic push-in, preserving the setting and character silhouettes. Extract the actual last frame from approved Clip 1 for Clip 2; extract Clip 2's actual last frame for Clip 3. Do not independently generate those continuity frames before footage exists.
+- 30 seconds, three Gemini clips of 10 seconds each (Gemini's limit is 10 seconds per generation).
+- 9:16 vertical, 1080 × 1920, 24 fps, H.264 / AAC.
+- Original hand-drawn 2D anime look: clean ink lines, flat cel shadows, strong key poses, selective speed lines.
+- No music anywhere. No text, logos or subtitles inside generated footage.
 
-## Gemini prompt template
-Original cinematic high-detail anime fantasy, vertical 9:16. Use supplied black and white wolf reference images as strict identity anchors. Maintain quadrupedal anatomy, fur patterns, relative scale and screen direction. Both wolves' fully black eyes have the identical fixed 1+3+3 seven-star pattern, no visible rings. Follow shared eye close-up. Deep-space battlefield, restrained celestial debris. Animate only the specified shot action and camera movement. Distinct anticipation, contact, recoil and recovery; readable silhouettes, stable anatomy, physically coherent motion. No music, singing, text, logos, subtitles, extra wolves, humanoid forms, gold constellation lines, amber eyes, excessive bloom or flicker. Use only synchronized roars, impacts, energy and environmental effects if audio generation is supported; otherwise add in editing. Do not generate narration in the clips; record separately.
+## Characters
 
-Append the corresponding timed shot action above to the template. Use clip 1 end frame for clip 2 and clip 2 end frame for clip 3 where supported. Keep every individual Gemini generation at or below 10 seconds; longer sequences must be assembled from separate clips. If unavailable, recreate matching framing from references. Generate and review sequentially.
+Both wolves are colossal quadrupeds of the same scale. Neither takes a humanoid form.
 
-## Audio and editorial gate
-No background music anywhere. Mythic measured narrator; leave the middle clip entirely to combat effects. Space sound is stylized cinematic sound design. Mix narration clearly above effects, avoid clipping, retain intentional silence. Export 1080x1920, 24 fps, H.264/AAC. Review all cuts for eye identity, anatomy, temporal continuity, black's defeat, audio sync, absence of music and unwanted text. Do not call a render approved until watched.
+- **Black wolf (the creator):** charcoal-black fur, one small soft star on the forehead, natural white and pale-gold starlight embedded along the spine and shoulders, subtle indigo nebula wisps in mane and tail. No gold lines, constellation patterns or amber irises.
+- **White wolf (design proposed, approval pending):** ivory-white fur, silver-blue rim light, no markings or armour.
+- **Eyes, both wolves:** entirely pitch-black with exactly seven white rank stars per eye: one brightest central star; three smaller inner stars at 12, 4 and 8 o'clock; three outer stars at 2, 6 and 10 o'clock at a larger radius. No visible rings, lines, coloured iris or white sclera. The [eye close-up](episode-01/assets/cosmic-wolves-seven-star-eyes.png) governs when stars are too small to read.
+- Damage on the black wolf after defeat: disheveled fur and a dimmed aura only. No gore.
+- Rank, stage, motives and the terms of exile are never stated or shown. The aura colours below are visual identifiers, not power-system rules.
 
-## Milestones
-1. Written canon and production specification: drafted. Visual references must be generated, reviewed and stored before declaring asset lock.
-2. Gemini access verified (signed in, portrait video mode visible); interactive control timed out before submission on 2026-12-23. Rendering is blocked, not complete. Updated black, white and eye references now stored; see [production status](episode-01/production/BATTLE-PRODUCTION-STATUS.md).
-3. Editing and final quality review: pending.
+## Setting
+
+A solid, cracked asteroid plateau with jagged rock spires, under a deep navy starfield with violet and cyan nebula and sparse floating rocks. The wolves' paws touch the ground in every grounded shot. The plateau has an edge that drops into open darkness; the black wolf goes over it in Clip 3.
+
+Auras: black wolf indigo-violet, white wolf silver-cyan. Shockwaves crack stone and throw dust and debris; they do not destroy galaxies.
+
+## The three clips
+
+| Clip | Time | What happens | Narration | Sound |
+|---|---|---|---|---|
+| 1 — The Charge | 00:00–00:10 | From the grounded keyframe, the black wolf digs in and bursts into a gallop; the white wolf countercharges a beat later. Side tracking shot of real four-leg footfalls, then a wide three-quarter as the distance closes. Both pounce. **End a fraction before contact.** | "When the black Cosmic Wolf was challenged, the heavens became their battlefield." | Snarls, heavy footfalls, snapping stone, wind rush, low ambience. A beat of silence at the pounce. |
+| 2 — The Clash | 00:10–00:20 | Starts on Clip 1's real last frame. Shoulder-to-shoulder impact, both land and skid back gouging rock, a short readable claw exchange (alternating, never mirrored), then they break apart and plant their paws as their auras surge and loose stones lift off the ground. | None by default. "Neither yielded." only if a clean gap opens between impacts. | Heavy impact, roars, claws on stone, skids, rising energy crackle. |
+| 3 — The Fall | 00:20–00:30 | Starts on Clip 2's real last frame. Final short charge, aura-wrapped collision, one decisive shockwave across the plateau, brief near-silence. The black wolf is thrown back, tumbles across the rock and over the edge into darkness. The white wolf stands upright. Hold on the black wolf's receding silhouette. | "When the battle ended, the black wolf had fallen. His exile had begun." | Explosive impact, falling debris, fading rumble, then silence. |
+
+The exact generation text is in the clip prompts: [Clip 1](episode-01/production/CLIP-01-ANIME-ACTION-PROMPT.md), [Clip 2](episode-01/production/CLIP-02-ANIME-ACTION-PROMPT.md), [Clip 3](episode-01/production/CLIP-03-ANIME-ACTION-PROMPT.md). Clip 1's prompt was written on 2026-12-23 after three earlier tests were rejected. Clips 2 and 3 are new drafts written on 2026-12-26 to match it and have not been generated yet.
+
+## References for generation
+
+Upload in this order of priority, as many as the Gemini mode accepts:
+
+1. [Grounded anime keyframe](episode-01/assets/clip-01-anime-grounded-keyframe.jpg) as Clip 1's first frame and the style anchor.
+2. [Seven-star eye close-up](episode-01/assets/cosmic-wolves-seven-star-eyes.png) as the identity reference for both wolves.
+3. [Black wolf full body](episode-01/assets/black-cosmic-wolf-reference.png) and [white wolf full body](episode-01/assets/white-cosmic-wolf-reference.png), if there is room.
+
+For Clips 2 and 3, the first frame is the actual last frame of the approved previous clip. Never generate those continuity frames separately before the footage exists.
+
+**Do not upload** `clip-01-opening-confrontation.png` (floating confrontation) or `cosmic-battlefield-background.png` (empty void plate). They belong to the retired floating staging.
+
+## Audio rules
+
+- No background music, singing or score.
+- Narration is a mythic, measured voice, recorded separately at a natural pace, mixed clearly above effects. Clip 2 belongs to combat sound.
+- Space sound is stylised cinematic sound design.
+- If Gemini's own audio contains music, voices or singing, mute it and rebuild the effects in the edit.
+
+## Approval gate
+
+Do not call any clip or the final cut approved until it has been watched in motion, start to finish. Check eye identity, anatomy, grounded contact, screen direction (black left, white right until a motivated camera move), readable impacts, the black wolf's defeat, audio sync, and that there is no music or unwanted text.
