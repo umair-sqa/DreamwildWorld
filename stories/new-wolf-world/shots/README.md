@@ -11,7 +11,7 @@ Every scene in every New Wolf World Short is written here as numbered shots that
 | [SHORT-03-THE-GIFT.md](SHORT-03-THE-GIFT.md) | Short 03 — The Gift of the Creator | 21 | 2:30 | First draft |
 | [SHORT-04-THE-PACK.md](SHORT-04-THE-PACK.md) | Short 04 — The Pack He Never Knew He Created | 20 | 2:29 | First draft |
 
-Nothing in these files has been generated. Every first-draft shot and narration line waits for Umair's approval.
+Short 01 has been made once in Google Flow as a narrated draft. What Flow changed, and the prompt fixes to use next time, are in [FLOW-NOTES-SHORT-01.md](FLOW-NOTES-SHORT-01.md). Shorts 02 to 04 have not been generated, and every first-draft shot and narration line still waits for Umair's approval.
 
 ## What every shot contains
 
