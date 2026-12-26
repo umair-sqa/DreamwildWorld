@@ -1,6 +1,12 @@
+> **SUPERSEDED. Do not use for production.**
+> This is the first 24-second, six-shot battle design (floating in an asteroid field). It was replaced by the 30-second, three-clip spec, and the floating staging was later replaced by the grounded anime direction. Its last narration line ("Defeated and exiled, he would forge a world of his own.") is not the current line.
+> Current instructions: [VIDEO-INDEX.md](../../VIDEO-INDEX.md). Kept for history only (moved here on 2026-12-26).
+
+---
+
 # Cosmic Wolves — cinematic battle preview
 
-Status: older 24-second design retained for reference. Superseded by the 30-second, three-clip production specification. No battle generation has completed. See [current production status](BATTLE-PRODUCTION-STATUS.md). No background music.
+Status: older 24-second design retained for reference. Superseded by the 30-second, three-clip production specification. No battle generation has completed. See [current production status](../production/BATTLE-PRODUCTION-STATUS.md). No background music.
 
 ## Visual identity
 Black wolf: approved charcoal-black fur, pitch-black eyes filled with tiny stars, one isolated forehead star, natural embedded starlight concentrated along shoulders, spine and flank, subtle violet-blue nebula wisps. No connecting lines or amber irises. White wolf: proposed snow-white fur, pitch-black star-filled eyes, powerful quadrupedal silhouette; no additional markings until approved. Both are Cosmic class, System Stage, seven bright rank stars (author-only; do not narrate). Keep scale, anatomy and identity consistent. No invented named abilities.

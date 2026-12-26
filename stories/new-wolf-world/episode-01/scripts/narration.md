@@ -1,29 +1,22 @@
-# Episode 01 narration
+# Episode 01 narration — The Exile
 
-## Source version
+**Index:** [VIDEO-INDEX.md](../../VIDEO-INDEX.md)  
+Narration is recorded separately, never generated inside clips. Mythic, measured voice at a natural pace. No music under it.
 
-The following text is transcribed from the saved storyboard. It is not time-locked to the 8-second edit.
+## Battle preview (0:00–0:30) — current
 
-> A star reached the end of its life, its light collapsing into silence…
+| Place at | Line | Status |
+|---|---|---|
+| 00:00.5–00:06.0 | "When the black Cosmic Wolf was challenged, the heavens became their battlefield." | Final text |
+| 00:17.0–00:18.0 | "Neither yielded." | Optional; only in a clear gap between impacts |
+| 00:24.0–00:29.5 | "When the battle ended, the black wolf had fallen. His exile had begun." | Final text |
 
-> But from its death, a new sun was born, and worlds began to turn…
+"Challenged" is framing only. The cause of the battle is not established and must not be explained.
 
-> And above them all, he watched — the Galaxy Wolf, once a Cosmic Alpha, now an exile… and the maker of a new world.
+## Rest of Short 01 (0:30–2:20)
 
-## Timing issue
+Not written yet. Follow the beats in the [Shorts plan](../../YOUTUBE-SHORTS-PRODUCTION-PLAN.md#short-01--the-exile): exile, isolation, the decision to build a new kind of pack, and turning toward the universe. About 260–310 spoken words fit a full Short at a natural pace, including the battle lines above.
 
-The storyboard assigns these sentences to three windows totalling 8 seconds, while a separate panel says narration is approximately 20 seconds. The full wording will not fit naturally into the 8-second cut.
+## Retired lines
 
-## Option A — Keep the 8-second cut (compressed VO)
-
-“A star died. A sun was born. Worlds awakened. Above them watched the Exiled Alpha.”
-
-This is a proposed shortened version, not the original narration. Record slowly enough to remain intelligible; otherwise omit VO.
-
-## Option B — Preserve the original narration
-
-Extend the video to roughly 18–22 seconds, leaving room for pauses and the final wolf reveal. Extend shots or add atmospheric holds rather than rushing the voiceover.
-
-## Audio-only alternative
-
-Use the three sound cues in the Kling prompt document plus a cinematic score. No narration.
+The First Flame lines ("A star reached the end of its life…", "the Galaxy Wolf, once a Cosmic Alpha…") and the 24-second design's closing line ("Defeated and exiled, he would forge a world of his own.") are not used. They are kept in `_superseded/`.

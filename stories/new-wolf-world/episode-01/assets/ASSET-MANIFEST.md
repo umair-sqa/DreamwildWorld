@@ -1,27 +1,27 @@
-# Episode 01 — Asset manifest
+# Episode 01 — asset manifest
 
-The battle's current character reference files are checked in below; other storyboard assets remain pending as listed.
+**Index:** [VIDEO-INDEX.md](../../VIDEO-INDEX.md) · **Editor handoff:** [EDITOR-HANDOFF-BATTLE-PREVIEW.md](../production/EDITOR-HANDOFF-BATTLE-PREVIEW.md)
 
-## Required assets
+Episode 01 is Short 01 "The Exile". Its first production unit is the 30-second battle preview. The old "The First Flame" pilot assets (dying star, new sun, three planets) are retired and listed in [_superseded/first-flame/ASSET-MANIFEST-first-flame.md](../_superseded/first-flame/ASSET-MANIFEST-first-flame.md).
 
-| Asset ID | Asset | Purpose | Needed for | Status |
-|---|---|---|---|---|
-| NWW-CHAR-01 | Galaxy Wolf — True Form | Character identity reference | Clip 1C and future episodes | Updated full-body reference stored: [black-cosmic-wolf-reference.png](black-cosmic-wolf-reference.png) |
-| NWW-CHAR-02 | Galaxy Wolf — Working Form (hooded) | Alternate character identity | Future story use; not visible in pilot clips | Referenced in storyboard; source file pending |
-| NWW-ENV-01 | Dying cyan-white star | Clip 1A start frame | Clip 1A | Referenced; source file pending |
-| NWW-ENV-02 | Golden/violet shockwave | Clip 1A end frame | Clip 1A | Referenced; source file pending |
-| NWW-ENV-03 | Amber nebula / cosmic dust | Clip 1B start frame | Clip 1B | Referenced; source file pending |
-| NWW-ENV-04 | Golden sun + three orbiting worlds | Clip 1B end and Clip 1C start | Clips 1B/1C | Referenced; source file pending |
-| NWW-ENV-05 | Galaxy Wolf cosmic backdrop | Clip 1C final frame | Clip 1C | Referenced; source file pending |
-| NWW-ENV-06 | Planet reference set | Lock identities for two rocky worlds and one blue ocean world | Clips 1B/1C | Referenced; source file pending |
-| NWW-BOARD-01 | Episode 01 storyboard — The Exiled Alpha | Timing, prompts, character and environment overview | Production reference | Saved in conversation; copy into repo if desired |
-| NWW-BOARD-02 | Episode 01 — The First Flame | Alternate board with clip prompts and package inventory | Production reference | Saved in conversation; copy into repo if desired |
-| NWW-BOARD-03 | Cosmic Alpha storyboard | Alternate storyboard and narration timing | Production reference | Saved in conversation; copy into repo if desired |
-| NWW-BOARD-04 | The Dying Star production brief | Shot timeline, audio and palette | Production reference | Saved in conversation; copy into repo if desired |
+## Current references (2026-12-26)
 
-## Visual identity lock
+| ID | File | Use | Status |
+|---|---|---|---|
+| NWW-CHAR-001 | [black-cosmic-wolf-reference.png](black-cosmic-wolf-reference.png) | Black wolf identity sheet | Approved design |
+| NWW-CHAR-002 | [white-cosmic-wolf-reference.png](white-cosmic-wolf-reference.png) | White wolf identity sheet (body and face) | Proposed design, approval pending. Landscape sheet, not 9:16. |
+| (no ID yet) | [cosmic-wolves-seven-star-eyes.png](cosmic-wolves-seven-star-eyes.png) | Authoritative eye design for both wolves; upload with every clip | Approved by Umair |
+| (no ID yet) | [clip-01-anime-grounded-keyframe.jpg](clip-01-anime-grounded-keyframe.jpg) | Clip 1 first frame and style anchor for the preview (grounded plateau, cel-shaded) | Current. Seven stars are too small to verify at this framing; the eye close-up governs. |
+| (retired) | [cosmic-battlefield-background.png](cosmic-battlefield-background.png) | **Do not upload.** Empty void plate from the retired floating staging | Superseded 2026-12-23 |
+| (retired) | [clip-01-opening-confrontation.png](clip-01-opening-confrontation.png) | **Do not upload.** Floating opening confrontation | Superseded 2026-12-23 |
+| — | Clip 2 and Clip 3 first frames | Extracted from the approved previous clip; never generated separately | Pending footage |
+| — | Source clips C1–C3, narration, effects, master | See [production status](../production/BATTLE-PRODUCTION-STATUS.md) | Not produced |
 
-**Galaxy Wolf — True Form (current approved design)**
+The ID column uses the story-level IDs from the [Shorts plan](../../YOUTUBE-SHORTS-PRODUCTION-PLAN.md#a-character-reference-assets) where one exists. The earlier pilot IDs `NWW-CHAR-01` and `NWW-CHAR-02` (True Form and hooded Working Form) are retired with the pilot; the hooded Working Form is still a story idea with no file.
+
+## Wolf identity lock
+
+**Black wolf (Galaxy Wolf) — True Form (current approved design)**
 
 - Colossal wolf with a full, powerful silhouette and dark charcoal-black fur, including legs and paws.
 - Both Cosmic Wolves at the System Stage have identical entirely pitch-black eyes containing exactly seven distinct white rank stars per eye: one brightest central star; three smaller inner stars at 12, 4 and 8 o'clock; three outer stars at 2, 6 and 10 o'clock, at a visibly larger radius. The circles are imaginary positioning guides only: no visible rings, connecting lines, colored irises, white sclera, or additional rank stars.
@@ -33,25 +33,17 @@ The battle's current character reference files are checked in below; other story
 - Majestic, ancient, controlled expression and calm three-quarter stance. Avoid a cute/cartoon look.
 - Character-reference framing: vertical 9:16, full body visible from ears to paws, with breathing room around the mane, tail, ears, and paws against a plain dark-grey background.
 
-**Supersession note:** This True Form design replaces the earlier storyboard description of bright amber/golden eyes and luminous constellation-like connecting lines. Those older details are obsolete for the current character reference and must not be reintroduced in new image or video prompts.
+This True Form design replaces the earlier storyboard description of bright amber/golden eyes and luminous constellation-like connecting lines. Those older details are obsolete and must not return in any prompt.
 
-**Galaxy Wolf — Working Form**
-- Hooded wolf-like figure in a deep blue cloak/robe.
-- Ornate gold trim and detailing.
-- Keep the design recognizably related to the True Form.
-- Do not assume this form appears in Episode 01; it is a reference for broader story development.
+**White wolf (proposed):** ivory-white fur, silver-blue rim light, the same seven-star pitch-black eyes, no markings or armour, same scale as the black wolf.
 
-## World asset identity lock
+**Galaxy Wolf — Working Form:** hooded wolf-like figure in a deep blue cloak with gold trim. A story idea only; not used in Episode 01 and no file exists.
 
-- Sun: central, bright golden/amber star.
-- Worlds: exactly three in the pilot system.
-- Two rocky planets; one blue ocean planet.
-- Reuse the same planet identity, relative scale, and orbital arrangement between Clips 1B and 1C.
-- Overall palette: void black/navy, cyan energy, warm creation gold, violet cosmic dust, and restrained white/pale-gold starlight embedded in the wolf's fur.
+## History
 
-## Cosmic Wolves battle preview — production attempt 2026-12-23
+### Battle preview references as recorded on 2026-12-23
 
-Target: 3 × ≤10 seconds, vertical 9:16, approximately 30 seconds; no music. The earlier creation pilot assets above are not battle footage.
+Target: 3 × ≤10 seconds, vertical 9:16, approximately 30 seconds; no music. The earlier creation pilot assets (now in `_superseded/first-flame/`) are not battle footage.
 
 | Asset | Status |
 |---|---|
@@ -67,7 +59,7 @@ Target: 3 × ≤10 seconds, vertical 9:16, approximately 30 seconds; no music. T
 
 Use all five current references together in Gemini when supported: black body, white body, shared eye design, battlefield plate and opening confrontation. If an input limit applies, prioritize opening confrontation as first frame and the shared eye close-up as identity reference, then supplement with character sheets and background as supported. The eye close-up is authoritative for exact star counts because the full-body images do not reliably resolve every small point; check the generated video against it. Do not mark battle video QC complete. See [production status](../production/BATTLE-PRODUCTION-STATUS.md).
 
-## Grounded anime action revision — current battle direction
+### Grounded anime action revision (2026-12-23)
 
 - [Anime grounded opening keyframe](clip-01-anime-grounded-keyframe.jpg) — new portrait cel-shaded frame, anchored on asteroid terrain, replacing the floating confrontation for this battle test. Existing design references remain authoritative; seven individual stars are not fully verifiable at wide framing.
 - [Revised generation prompt](../production/CLIP-01-ANIME-ACTION-PROMPT.md) — actual galloping, staggered actions, camera cuts and a pre-impact endpoint. Do not upload the old floating confrontation or empty void plate for this test.

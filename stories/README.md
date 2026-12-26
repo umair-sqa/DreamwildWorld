@@ -6,7 +6,7 @@ This folder contains all independent DreamwildWorld story projects.
 
 | Story ID | Story / series | Format / genre | Status | Story folder |
 |---|---|---|---|---|
-| NWW | New Wolf World: The Exiled Alpha | Cosmic fantasy / mythology shorts | Pilot documented; render/release unverified | [new-wolf-world](new-wolf-world/README.md) |
+| NWW | New Wolf World: The Exiled Alpha | Cosmic fantasy / mythology shorts | Short 01 battle preview in pre-production; nothing released | [new-wolf-world](new-wolf-world/README.md) · [video index](new-wolf-world/VIDEO-INDEX.md) |
 
 Update this table whenever a story is created, paused, renamed, or completed.
 
@@ -17,8 +17,9 @@ Update this table whenever a story is created, paused, renamed, or completed.
 3. Write a story bible before building episode folders.
 4. Keep characters, world rules, locations, visual references, and story canon inside that story's folder.
 5. Give each episode its own brief, clips, prompts, asset manifest, script, edit plan, and review checklist.
-6. Track release status separately from generation and editing status.
-7. Never assume one story shares characters, lore, world rules, or continuity with another story. A crossover requires an explicit story decision.
+6. Keep a `VIDEO-INDEX.md` in the story folder that names the one current document for each video. When a direction changes, update the index and move the replaced files into an `_superseded/` folder with a banner in the same change.
+7. Track release status separately from generation and editing status.
+8. Never assume one story shares characters, lore, world rules, or continuity with another story. A crossover requires an explicit story decision.
 
 ## Story lifecycle
 

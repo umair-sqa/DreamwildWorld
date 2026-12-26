@@ -4,7 +4,8 @@
 **Series:** New Wolf World: The Exiled Alpha  
 **Format:** YouTube Shorts, under 3 minutes per video  
 **Visual production:** AI-generated animated scenes with narration  
-**Status:** Production plan; scripts, generated footage, and release are not yet approved or verified
+**Status:** Production plan; scripts, generated footage, and release are not yet approved or verified  
+**Index of current documents for each video:** [VIDEO-INDEX.md](VIDEO-INDEX.md)
 
 ## 1. Production objective
 
@@ -13,7 +14,9 @@ Adapt the canonical origin story into a connected sequence of vertical cinematic
 - Target runtime: approximately 2:00–2:40 per Short.
 - Hard runtime limit: under 3:00, including title cards and end cards.
 - Primary format: 9:16 vertical.
-- Visual approach: AI-generated animated clips assembled in an editor.
+- Visual approach: AI-generated animated clips assembled in an editor, in an original hand-drawn 2D anime look (clean ink lines, flat cel shadows). The [grounded battle keyframe](episode-01/assets/clip-01-anime-grounded-keyframe.jpg) is the style anchor for the series (default set 2026-12-26, pending Umair's okay for Shorts 02–04).
+- Combat staging: grounded. Wolves fight on solid terrain with real paw contact and weight; no floating face-offs or mirrored poses.
+- Battle preview: the 30-second battle preview is the first 30 seconds of Short 01 and is also released on its own as a teaser. See [SHORT-01-BATTLE-PRODUCTION.md](SHORT-01-BATTLE-PRODUCTION.md).
 - Story delivery: third-person narration, restrained dialogue, battle sound effects, environmental ambience, and deliberate silence; no music.
 - Audience: viewers encountering the world for the first time. The story must be understandable without reading the repository's lore files.
 
@@ -48,10 +51,10 @@ The four-part structure below is a proposed production breakdown, not a claim th
 
 | Beat | Approx. time | Visual / story purpose |
 |---|---:|---|
-| Opening hook | 0:00–0:08 | Two great Cosmic Wolves appear in a vast cosmic battlefield. |
-| Collision | 0:08–0:25 | Escalating anime-inspired combat with readable physical exchanges and a decisive energy collision. |
-| Defeat | 0:25–0:40 | The black wolf falls; the white wolf remains. |
-| Exile | 0:40–1:00 | The black wolf is cast out into the void. |
+| Opening hook: the charge | 0:00–0:10 | Battle preview Clip 1: both wolves charge across an asteroid plateau. |
+| Collision: the clash | 0:10–0:20 | Battle preview Clip 2: grounded anime combat with readable physical exchanges. |
+| Defeat: the fall | 0:20–0:30 | Battle preview Clip 3: decisive collision; the black wolf falls over the plateau's edge; the white wolf remains. |
+| Exile | 0:30–1:00 | The black wolf is cast out into the void. |
 | Isolation | 1:00–1:35 | He faces the emptiness and has no one to depend on. |
 | New ambition | 1:35–2:05 | He decides to create a new kind of pack and a world of his own. |
 | Closing hook | 2:05–2:20 | He turns toward the distant universe, beginning his journey. |
@@ -113,7 +116,7 @@ The four-part structure below is a proposed production breakdown, not a claim th
 ## 4. Animation and editing standards
 
 - Canvas: 1080 × 1920, vertical 9:16.
-- Frame rate: 24 or 30 FPS; select one for the project and keep it consistent.
+- Frame rate: 24 FPS for every Short (locked 2026-12-26 to match the battle preview).
 - Gemini video generations are limited to 10 seconds per clip. Plan each generation at 10 seconds or less (use shorter clips when a beat needs tighter control), then assemble multiple clips in the editor. Treat 10 seconds as a per-generation ceiling, not the target duration for every shot.
 - Keep important subjects and visual information inside mobile-safe framing.
 - Use recurring character and environment reference images wherever the generation tool supports them.
@@ -256,12 +259,12 @@ A Short is not ready for release until:
 | Deliverable | Status |
 |---|---|
 | Canon origin story | Draft exists |
-| Creator lore reference | Exists; requires updates from latest canon decisions |
+| Creator lore reference | Exists; eye design locked 2026-12-23 |
 | YouTube Shorts production plan | Documented here |
-| Short 01 narration | Battle preview script drafted |
-| Short 01 storyboard | Battle preview shot plan drafted |
-| Character reference pack | Partially established; white wolf still needed |
-| Animation prompts | See Short 01 battle production package; rendering pending |
+| Short 01 narration | Battle preview lines final; 0:30–2:20 not written |
+| Short 01 storyboard | Battle preview: three-clip grounded plan and [editor handoff](episode-01/production/EDITOR-HANDOFF-BATTLE-PREVIEW.md); 0:30–2:20 not storyboarded |
+| Character reference pack | Black wolf and seven-star eyes approved; white wolf proposed, approval pending |
+| Animation prompts | Battle preview Clip 1 ready; Clips 2 and 3 drafted 2026-12-26; none approved |
 | Generated clips | Not verified |
 | Edited Shorts | Not started |
 | Published videos | Not verified |

@@ -1,5 +1,14 @@
 # Clip 1 — grounded anime charge
 
+**Status:** current (written 2026-12-23). Index: [VIDEO-INDEX.md](../../VIDEO-INDEX.md). Spec: [SHORT-01-BATTLE-PRODUCTION.md](../../SHORT-01-BATTLE-PRODUCTION.md).  
+**Gemini mode:** video, portrait 9:16, 10 seconds.  
+**Upload:** [clip-01-anime-grounded-keyframe.jpg](../assets/clip-01-anime-grounded-keyframe.jpg) as the first frame, plus [cosmic-wolves-seven-star-eyes.png](../assets/cosmic-wolves-seven-star-eyes.png) as identity reference. Do not upload the floating confrontation or the empty void plate.  
+**Save the result as:** `NWW-EP01-C01-v##.mp4` (see the [editor handoff](EDITOR-HANDOFF-BATTLE-PREVIEW.md#file-naming)).
+
+Paste everything below the line as the prompt.
+
+---
+
 Create a 10-second vertical 9:16 original hand-drawn 2D anime ACTION scene. Use the uploaded grounded anime keyframe as the exact first frame and visual style; use the shared eye design only as identity reference. Do not reproduce any older floating scene.
 
 Setting: solid continuous asteroid plateau under a vast star-filled sky. Both wolves are massive quadrupeds. Black wolf: charcoal, tiny forehead star, subtle embedded spine stars. White wolf: ivory fur. Both have pitch-black eyes with fixed seven white stars (1 bright central, 3 inner, 3 outer); no colored iris, rings or gold connections. Keep black on left and white on right.

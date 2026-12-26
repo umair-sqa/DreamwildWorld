@@ -4,7 +4,8 @@
 **Format:** YouTube Shorts fantasy series / cosmic mythology (AI-generated animation with narration)  
 **Core origin story:** [The Exiled Alpha — World Origin Story](ORIGIN-STORY.md)  
 **Author-only setting notes:** [Creator and Cosmic Wolf Setting Notes](CREATOR-LORE.md)  
-**Pilot production status:** Earlier storyboard documentation exists, but the actual rendered video and release status are unverified.
+**Which document is current for each video:** [VIDEO-INDEX.md](VIDEO-INDEX.md) (start here for any production work)  
+**Production status (2026-12-26):** Short 01's 30-second battle preview is in pre-production; no approved footage or release yet.
 
 ## Logline
 
@@ -41,7 +42,7 @@ The hooded Working Form remains a separate visual reference; do not assume it ap
 
 ## Legacy pilot material
 
-The existing Episode 01 storyboard files contain an older sequence involving a dying star, a newborn sun, and three orbiting planets. That sequence does **not** represent the canonical origin story above. Treat it as legacy / superseded storyboard material, not as authority for the creator's backstory. Any future adaptation of the origin story must follow [ORIGIN-STORY.md](ORIGIN-STORY.md).
+The old Episode 01 pilot "The First Flame" (a dying star, a newborn sun and three orbiting planets) does **not** represent the canonical origin story above. On 2026-12-26 its files were moved to [episode-01/_superseded/first-flame/](episode-01/_superseded/first-flame/) and marked superseded. Episode 01 is now Short 01 "The Exile". Any adaptation of the origin story must follow [ORIGIN-STORY.md](ORIGIN-STORY.md).
 
 
 ## YouTube Shorts production
@@ -59,6 +60,8 @@ The production plan defines episode beats, animation/editing standards, approval
 ## Tone and production direction
 
 - Mysterious, majestic, cosmic, and melancholic-to-hopeful.
-- Cinematic, high-detail cosmic environments and realistic fantasy character art.
-- Vertical 9:16 for short-form video where applicable.
+- Cinematic, high-detail cosmic environments in an original hand-drawn 2D anime look (clean ink lines, flat cel shadows), anchored on the [grounded battle keyframe](episode-01/assets/clip-01-anime-grounded-keyframe.jpg).
+- Grounded combat: real paw contact, weight and footfalls on solid terrain.
+- No music in any video: narration, sound effects, ambience and silence only.
+- Vertical 9:16, 1080 × 1920, 24 fps.
 - No on-screen text, watermark, or letterboxing inside generated footage. Add titles in post-production if needed.
